@@ -5,16 +5,18 @@ function determinationOfPi(r) {
   } else {
     pi = 3.14;
   }
-  return pi
+  return pi;
 }
 
 function area(r) {
+  let area = 0;
   return (area = determinationOfPi(r) * r * r);
 }
 
 console.log("Area: " + area(25));
 
 function around(r) {
+  let around = 0;
   return (around = 2 * determinationOfPi(r) * r);
 }
 
