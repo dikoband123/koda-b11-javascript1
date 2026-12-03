@@ -1,7 +1,3 @@
-let pi = 0;
-let luas = 0;
-let keliling = 0;
-
 function penentuanPi(r) {
   if (r % 7 === 0) {
     pi = 22 / 7;
