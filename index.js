@@ -1,4 +1,4 @@
-function penentuanPi(r) {
+function determinationOfPi(r) {
   let pi = 0;
   if (r % 7 === 0) {
     pi = 22 / 7;
@@ -8,14 +8,14 @@ function penentuanPi(r) {
   return pi
 }
 
-function menghitungLuas(r) {
-  return (luas = penentuanPi(r) * r * r);
+function area(r) {
+  return (area = determinationOfPi(r) * r * r);
 }
 
-console.log("Luas: " + menghitungLuas(25));
+console.log("Area: " + area(25));
 
-function menghitungKeliling(r) {
-  return (keliling = 2 * penentuanPi(r) * r);
+function around(r) {
+  return (around = 2 * determinationOfPi(r) * r);
 }
 
-console.log("Keliling: " + menghitungKeliling(27));
+console.log("Around: " + around(27));
