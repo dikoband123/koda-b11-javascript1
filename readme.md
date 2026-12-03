@@ -1,12 +1,11 @@
 ## Penjelasan Kode
 
 1. Mulai
-2. Buat *Object* dengan nama **cirleCalculation**, yang didalamnya ada properti dengan nama pi dengan nilai 0 dan method untuk menentukan nilai pi apakah bernilai 22/7 atau 3.14, dengan nama **determinationOfPi** dengan perintah jika nilai jari-jari habis dibagi 7 atau sisa bagi dari r dengan 7 adalah 0, maka this.pi = 22 / 7. Jika tidak, maka this.pi = 3.14, dan nilai yang di kembalikan adalah this.pi.
-3. Setelah itu, buat fungsi dengan nama area dengan parameter jari-jari dan didalam fungsi itu inisialisasi nilai variabel area = 0
-dan kembalikan nilai area = cirleCalculation.determinationOfPi(r) * r * r
-4. Tampilkan area
-5. Setelah itu, buat fungsi dengan nama around dengan parameter jari-jari dan didalam fungsi itu inisialisasi nilai variabel around = 0
-dan kembalikan nilai around = 2 * cirleCalculation.determinationOfPi(r) * r
+2. Buat function dengan nama determinationOfPi(), yang didalamnya untuk menentukan nilai pi. Jika jari-jari tidak bersisa jika di bagi dengan 7, maka pi sama dengan 22/7, jika tidak, maka pi = 3.14
+3. Lalu buat function dengan nama area(r) yang didalamnya mengembalikan nilai luas lingkaran
+4. Setelah itu, buat function dengan nama around(r) yang didalamnya mengembalikan nilai keliling lingkaran
+5. Buat function dengan nama show(r, callback)
+untuk menampilkan hasil dari perhitungan luas lingkaran maupun keliling lingkarang dengan nilai yang bisa diubah-ubah
 6. Tampilkan around
 
 ---

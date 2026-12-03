@@ -55,8 +55,8 @@ function around(r) {
   return (result = 2 * determinationOfPi() * r);
 }
 
-function show(r, cb) {
-  console.log(cb(r));
+function show(r, callback) {
+  console.log(callback(r));
 }
 
 show(25, area);
