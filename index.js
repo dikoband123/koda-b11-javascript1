@@ -1,25 +1,24 @@
 const cirleCalculation = {
   pi: 0,
-  determinationOfPi: function(r) {
-    if (r % 7 === 0)  {
-      this.pi = 22 / 7
+  result: 0,
+  determinationOfPi: function (r) {
+    if (r % 7 === 0) {
+      this.pi = 22 / 7;
     } else {
       this.pi = 3.14;
     }
     return this.pi;
-  }
-}
+  },
+  area: function (r) {
+    return (this.result = cirleCalculation.determinationOfPi(r) * r * r);
+  },
+  around: function (r) {
+    return (this.result = 2 * cirleCalculation.determinationOfPi(r) * r);
+  },
+  show: function () {
+    console.log("Area: " + cirleCalculation.area(25));
+    console.log("Around: " + cirleCalculation.around(26));
+  },
+};
 
-function area(r) {
-  let area = 0;
-  return (area = cirleCalculation.determinationOfPi(r) * r * r);
-}
-
-console.log("Area: " + area(25));
-
-function around(r) {
-  let around = 0;
-  return (around = 2 * cirleCalculation.determinationOfPi(r) * r);
-}
-
-console.log("Around: " + around(27));
+cirleCalculation.show();
