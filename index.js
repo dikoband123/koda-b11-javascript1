@@ -1,7 +1,7 @@
 const circleCalculation = {
   pi: 0,
   result: 0,
-  r: 25,
+  r: 0,
   determinationOfPi: function () {
     if (this.r % 7 === 0) {
       this.pi = 22 / 7;
@@ -11,15 +11,24 @@ const circleCalculation = {
     return this.pi;
   },
   area: function () {
-    return (this.result = circleCalculation.determinationOfPi(this.r) * this.r * this.r);
+    return (this.result =
+      circleCalculation.determinationOfPi(this.r) * this.r * this.r);
   },
   around: function () {
-    return (this.result = 2 * circleCalculation.determinationOfPi(this.r) * this.r);
+    return (this.result =
+      2 * circleCalculation.determinationOfPi(this.r) * this.r);
   },
-  show: function (r) {
+  show: function () {
     console.log("Area: " + circleCalculation.area(this.r));
     console.log("Around: " + circleCalculation.around(this.r));
   },
 };
 
+circleCalculation.r = 25;
+circleCalculation.show();
+
+circleCalculation.r = 26;
+circleCalculation.show();
+
+circleCalculation.r = 27;
 circleCalculation.show();
