@@ -1,12 +1,10 @@
 ## Penjelasan Kode
 
 1. Mulai
-2. Buat function dengan nama determinationOfPi(), yang didalamnya untuk menentukan nilai pi. Jika jari-jari tidak bersisa jika di bagi dengan 7, maka pi sama dengan 22/7, jika tidak, maka pi = 3.14
-3. Lalu buat function dengan nama area(r) yang didalamnya mengembalikan nilai luas lingkaran
-4. Setelah itu, buat function dengan nama around(r) yang didalamnya mengembalikan nilai keliling lingkaran
-5. Buat function dengan nama show(r, callback)
-untuk menampilkan hasil dari perhitungan luas lingkaran maupun keliling lingkarang dengan nilai yang bisa diubah-ubah
-6. Tampilkan around
+2. Buat function dengan nama determinationOfPi(r, callback), yang didalamnya untuk menentukan nilai pi. Jika jari-jari tidak bersisa jika di bagi dengan 7, maka pi sama dengan 22/7, jika tidak, maka pi = 3.14, lalu tambahkan console.log(callback(r, pi))
+3. Lalu buat function dengan nama area(r, pi) yang didalamnya mengembalikan nilai luas lingkaran
+4. Setelah itu, buat function dengan nama around(r, pi) yang didalamnya mengembalikan nilai keliling lingkaran
+5. Tampilkan area maupun around dengan memanggil fungsi determinationOfPi(26, area) atau bisa ditukar menjadi around misalkan determinationOfPi(26, area)
 
 ---
 

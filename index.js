@@ -34,27 +34,23 @@
 
 // circleCalculation.show();
 
-function determinationOfPi(r) {
+function determinationOfPi(r, callback) {
   let pi = 0;
   if (r % 7 === 0) {
     pi = 22 / 7;
   } else {
     pi = 3.14;
   }
-  return pi;
+  console.log(callback(r, pi));
 }
 
-function area(r) {
-  return (result = determinationOfPi() * r * r);
+function area(r, pi) {
+  return (result = pi * r * r);
 }
 
-function around(r) {
-  return (result = 2 * determinationOfPi() * r);
+function around(r, pi) {
+  return (result = 2 * pi * r);
 }
 
-function show(r, callback) {
-  console.log(callback(r));
-}
-
-show(21, area);
-show(25, around);
+determinationOfPi(26, area);
+determinationOfPi(25, around);
